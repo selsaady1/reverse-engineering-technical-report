@@ -4,6 +4,8 @@
 
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-0a7?style=flat-square) 
 
+![Reverse-Engineering Technical Report](images/diagram.png)
+
 ### 🌐 Live project page → **https://selsaady1.github.io/reverse-engineering-technical-report/**
 
 ## Overview
@@ -24,9 +26,13 @@ The team chose a product with a clear engineering function, more than five compo
 ## Repository Structure
 ```
 .gitignore
+.nojekyll
 LICENSE
 README.md
 docs/Reverse Engineering - Proposal.docx
+images/diagram.png
+images/diagram.svg
+index.html
 ```
 
 ## Results
